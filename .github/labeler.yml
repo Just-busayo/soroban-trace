@@ -1,0 +1,15 @@
+"module:xdr-decoder":
+  - changed-files:
+      - any-glob-to-any-file: ["src/decoder/**"]
+"module:simulator":
+  - changed-files:
+      - any-glob-to-any-file: ["src/simulator/**"]
+"module:budget-rules":
+  - changed-files:
+      - any-glob-to-any-file: ["src/budget/**"]
+"module:cli":
+  - changed-files:
+      - any-glob-to-any-file: ["src/cli/**", "src/index.ts", "src/types.ts"]
+"module:docs-dx":
+  - changed-files:
+      - any-glob-to-any-file: ["fixtures/**", "docs/**", "scripts/**", ".github/**", ".devcontainer/**"]

@@ -1,0 +1,10 @@
+{
+  "name": "soroban-trace Dev Container",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bookworm",
+  "postCreateCommand": "npm run setup",
+  "customizations": {
+    "vscode": {
+      "settings": { "task.allowAutomaticTasks": "off" }
+    }
+  }
+}

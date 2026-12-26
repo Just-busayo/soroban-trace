@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a bug in soroban-trace
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module
+      options:
+        - "module:xdr-decoder — src/decoder/**"
+        - "module:simulator — src/simulator/**"
+        - "module:budget-rules — src/budget/**"
+        - "module:cli — src/cli/**"
+        - "module:docs-dx — fixtures/, docs/, scripts/, .github/"
+        - "Not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      render: shell
+    validations:
+      required: true
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/soroban-relay-labs/soroban-trace/blob/main/CODE_OF_CONDUCT.md).
+          required: true

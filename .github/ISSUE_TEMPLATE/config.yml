@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contributing Guide
+    url: https://github.com/soroban-relay-labs/soroban-trace/blob/main/CONTRIBUTING.md
+    about: How to claim issues and open PRs
+  - name: Security Advisories
+    url: https://github.com/soroban-relay-labs/soroban-trace/security/advisories/new
+    about: Report vulnerabilities privately

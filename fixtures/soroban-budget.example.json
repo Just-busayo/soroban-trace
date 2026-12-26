@@ -1,0 +1,9 @@
+{
+  "name": "soroban-trace-default-budget",
+  "maxCpuInstructions": 100000000,
+  "maxReadBytes": 131072,
+  "maxWriteBytes": 65536,
+  "maxResourceFee": "5000000",
+  "maxReadOnlyKeys": 20,
+  "maxReadWriteKeys": 10
+}
